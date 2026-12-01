@@ -1,4 +1,4 @@
-# Gitleaks configuration for clipwake
+# Gitleaks configuration for neon-data-heist
 # https://github.com/gitleaks/gitleaks
 
 [allowlist]
