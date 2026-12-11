@@ -23,7 +23,7 @@ Open the local dev server in your browser. Build for production with `npm run bu
 
 ## Mission
 
-**MISSION 01 — KYOSHI-DELTA VAULT**
+**MISSION 01, KYOSHI-DELTA VAULT**
 
 Navigate a multi-room facility with:
 - **5 data fragments** (80cr each)
