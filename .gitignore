@@ -29,3 +29,5 @@ dist-ssr
 .secrets.baseline
 docs/codebase-notes.md
 docs/superpowers/
+
+/AGENTS.md
